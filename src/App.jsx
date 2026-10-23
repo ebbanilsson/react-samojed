@@ -1,8 +1,8 @@
-import History from "./pages/History.jsx";
+import Dogs from "./pages/Dogs";
 import "./assets.css";
 
 function App() {
-  return <History />;
+  return <Dogs />;
 }
 
 export default App;
