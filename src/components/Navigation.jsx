@@ -1,24 +1,48 @@
+
+import { Link } from "react-router-dom";
+
 function Navigation() {
   return (
     <nav className="site-nav" aria-label="Huvudmeny">
       <div className="inner nav-inner">
         <ul className="nav-list">
-          <li><a href="/">Huvudsida</a></li>
+          <li>
+            <Link to="/">Huvudsida</Link>
+          </li>
 
           <li className="dropdown">
-            <a href="#om-oss">Om oss ▾</a>
+            <button
+              type="button"
+              className="dropdown-trigger"
+              aria-label="Om oss"
+            >
+              Om oss ▾
+            </button>
 
             <ul className="dropdown-menu">
-              <li><a href="/historik">Historik</a></li>
+              <li>
+                <Link to="/historik">Historik</Link>
+              </li>
               <li><a href="#kopa-valp">Köpa valp</a></li>
               <li><a href="#bruksomraden">Bruksområden</a></li>
             </ul>
           </li>
 
-          <li><a href="/galleri">Galleri</a></li>
-          <li><a href="/hundar">Våra hundar</a></li>
-          <li><a href="#kullar">Kullar</a></li>
-          <li><a href="/kontakt">Kontakt</a></li>
+          <li>
+            <Link to="/galleri">Galleri</Link>
+          </li>
+
+          <li>
+            <Link to="/hundar">Våra hundar</Link>
+          </li>
+
+          <li>
+            <a href="#kullar">Kullar</a>
+          </li>
+
+          <li>
+            <Link to="/kontakt">Kontakt</Link>
+          </li>
         </ul>
 
         <button
