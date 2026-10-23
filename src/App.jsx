@@ -1,8 +1,8 @@
-import Home from "./Home";
+import Gallery from "./pages/Gallery";
 import "./assets.css";
 
 function App() {
-  return <Home />;
+  return <Gallery />;
 }
 
 export default App;
