@@ -1,8 +1,8 @@
-import Dogs from "./pages/Dogs";
+import Contact from "./pages/Contact.jsx";
 import "./assets.css";
 
 function App() {
-  return <Dogs />;
+  return <Contact />;
 }
 
 export default App;
