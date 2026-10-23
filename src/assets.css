@@ -804,3 +804,22 @@ body{
     background-color: #E889AB;
 }
 
+.site-nav .dropdown-trigger {
+    appearance: none;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    color: inherit;
+    font: inherit;
+    font-size: inherit;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+}
+
+.site-nav .dropdown-trigger:hover {
+    background-color: #F4A7C1;
+    color: #7A1E48;
+}
+
