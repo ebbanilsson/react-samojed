@@ -1,8 +1,8 @@
-import Gallery from "./pages/Gallery";
+import History from "./pages/History.jsx";
 import "./assets.css";
 
 function App() {
-  return <Gallery />;
+  return <History />;
 }
 
 export default App;

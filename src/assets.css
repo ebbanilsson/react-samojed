@@ -791,3 +791,16 @@ body{
   }
 }
 
+.pink-button {
+    background-color: #F4A7C1;
+    color: #7A1E48;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.pink-button:hover {
+    background-color: #E889AB;
+}
+
